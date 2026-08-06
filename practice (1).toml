@@ -1,0 +1,141 @@
+[metadata]
+version = "5.0"
+timestamp = "2026-06-13 18:11:43"
+
+[grid]
+dimension = "2D"
+type = "translation"
+"dz/dth" = 0.01
+"nz/nth" = 1
+casefile = "grid.cas"
+side_wall_bc = [7, 7]
+offset = [0.0, 0.0]
+scale_factor = 1.0
+
+[mesh.densities]
+nG2 = {value = 20, curves = "5,7"}
+nG1 = {value = 20, curves = "2,4"}
+nG0 = {value = 20, curves = "1,3,6"}
+[geometry]
+points = [
+    [
+        0.2003656307129799,
+        0.6962859617049937,
+    ],
+    [
+        0.20036563071297991,
+        0.40089483306071394,
+    ],
+    [
+        0.3995381506783412,
+        0.3999326469739247,
+    ],
+    [
+        0.40050033676513036,
+        0.6972481477917828,
+    ],
+    [
+        0.8007697488694314,
+        0.7001347060521504,
+    ],
+    [
+        0.8007697488694314,
+        0.5019243721735783,
+    ],
+]
+line_groups = [
+    [
+        0,
+        2,
+        5,
+    ],
+    [
+        1,
+        3,
+    ],
+    [
+        4,
+        6,
+    ],
+]
+
+[[geometry.curves]]
+id = 0
+type = "line"
+points = [
+    1,
+    0,
+]
+line_group = 0
+
+[[geometry.curves]]
+id = 1
+type = "line"
+points = [
+    0,
+    3,
+]
+line_group = 1
+
+[[geometry.curves]]
+id = 2
+type = "line"
+points = [
+    3,
+    2,
+]
+line_group = 0
+
+[[geometry.curves]]
+id = 3
+type = "line"
+points = [
+    1,
+    2,
+]
+line_group = 1
+
+[[geometry.curves]]
+id = 4
+type = "line"
+points = [
+    3,
+    4,
+]
+line_group = 2
+
+[[geometry.curves]]
+id = 5
+type = "line"
+points = [
+    4,
+    5,
+]
+line_group = 0
+
+[[geometry.curves]]
+id = 6
+type = "line"
+points = [
+    2,
+    5,
+]
+line_group = 2
+
+[[geometry.blocks]]
+id = 0
+curves = [
+    1,
+    2,
+    3,
+    -4,
+]
+
+[[geometry.blocks]]
+id = 1
+curves = [
+    3,
+    7,
+    -6,
+    -5,
+]

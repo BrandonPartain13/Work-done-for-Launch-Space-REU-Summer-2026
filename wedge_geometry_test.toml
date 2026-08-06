@@ -1,0 +1,82 @@
+# Generated 2026-06-21 12:00:17.408880
+
+[[points]]
+id = 0
+coords = [0.20000000, 0.70000000]
+
+[[points]]
+id = 1
+coords = [0.40000000, 0.70000000]
+
+[[points]]
+id = 2
+coords = [0.80000000, 0.70000000]
+
+[[points]]
+id = 3
+coords = [0.20000000, 0.40000000]
+
+[[points]]
+id = 4
+coords = [0.40000000, 0.40000000]
+
+[[points]]
+id = 5
+coords = [0.80000000, 0.50000000]
+
+[[curves]]
+id = 1
+type = "spline"
+control_points = [0, 0, 3, 3]
+degree = 3
+rational = false
+line_group = 1
+
+[[curves]]
+id = 2
+type = "spline"
+control_points = [0, 0, 1, 1]
+degree = 3
+rational = false
+line_group = 2
+
+[[curves]]
+id = 3
+type = "spline"
+control_points = [1, 1, 4, 4]
+degree = 3
+rational = false
+line_group = 1
+
+[[curves]]
+id = 4
+type = "spline"
+control_points = [3, 3, 4, 4]
+degree = 3
+rational = false
+line_group = 2
+
+[[curves]]
+id = 5
+type = "spline"
+control_points = [1, 1, 2, 2]
+degree = 3
+rational = false
+line_group = 3
+
+[[curves]]
+id = 6
+type = "spline"
+control_points = [2, 2, 5, 5]
+degree = 3
+rational = false
+line_group = 1
+
+[[curves]]
+id = 7
+type = "spline"
+control_points = [4, 4, 5, 5]
+degree = 3
+rational = false
+line_group = 3
+

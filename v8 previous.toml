@@ -1,0 +1,2309 @@
+[metadata]
+version = "5.0"
+timestamp = "2026-06-28 08:26:59"
+
+[grid]
+dimension = "2D"
+type = "translation"
+"dz/dth" = 0.01
+"nz/nth" = 1
+casefile = "grid.cas"
+side_wall_bc = [7, 7]
+offset = [0.0, 0.0]
+scale_factor = 1.0
+[geometry]
+points = [
+    [
+        -0.35,
+        1.5,
+    ],
+    [
+        -0.48,
+        1.45,
+    ],
+    [
+        -0.62,
+        1.36,
+    ],
+    [
+        -0.75,
+        1.22,
+    ],
+    [
+        -0.9,
+        1.03,
+    ],
+    [
+        -1.03,
+        0.8,
+    ],
+    [
+        -1.12,
+        0.55,
+    ],
+    [
+        -1.18,
+        0.28,
+    ],
+    [
+        -1.2,
+        0.0,
+    ],
+    [
+        -1.18,
+        -0.28,
+    ],
+    [
+        -1.12,
+        -0.55,
+    ],
+    [
+        -1.07,
+        -0.68,
+    ],
+    [
+        -0.95,
+        -0.92,
+    ],
+    [
+        -0.8,
+        -1.12,
+    ],
+    [
+        -0.65,
+        -1.28,
+    ],
+    [
+        -0.5,
+        -1.4,
+    ],
+    [
+        -0.36,
+        -1.48,
+    ],
+    [
+        -0.22,
+        -1.53,
+    ],
+    [
+        -0.1,
+        -1.55,
+    ],
+    [
+        0.0,
+        1.55,
+    ],
+    [
+        0.0,
+        -1.55,
+    ],
+    [
+        0.0,
+        0.0,
+    ],
+    [
+        0.10909091,
+        1.54272727,
+    ],
+    [
+        0.10909091,
+        -1.54272727,
+    ],
+    [
+        0.10909091,
+        0.0,
+    ],
+    [
+        0.21818182,
+        1.53545455,
+    ],
+    [
+        0.21818182,
+        -1.53545455,
+    ],
+    [
+        0.21818182,
+        0.0,
+    ],
+    [
+        0.32727273,
+        1.52818182,
+    ],
+    [
+        0.32727273,
+        -1.52818182,
+    ],
+    [
+        0.32727273,
+        0.0,
+    ],
+    [
+        0.43636364,
+        1.52090909,
+    ],
+    [
+        0.43636364,
+        -1.52090909,
+    ],
+    [
+        0.43636364,
+        0.0,
+    ],
+    [
+        0.54545455,
+        1.51363636,
+    ],
+    [
+        0.54545455,
+        -1.51363636,
+    ],
+    [
+        0.54545455,
+        0.0,
+    ],
+    [
+        0.65454545,
+        1.50636364,
+    ],
+    [
+        0.65454545,
+        -1.50636364,
+    ],
+    [
+        0.65454545,
+        0.0,
+    ],
+    [
+        0.76363636,
+        1.49909091,
+    ],
+    [
+        0.76363636,
+        -1.49909091,
+    ],
+    [
+        0.76363636,
+        0.0,
+    ],
+    [
+        0.87272727,
+        1.49181818,
+    ],
+    [
+        0.87272727,
+        -1.49181818,
+    ],
+    [
+        0.87272727,
+        0.0,
+    ],
+    [
+        0.98181818,
+        1.48454545,
+    ],
+    [
+        0.98181818,
+        -1.48454545,
+    ],
+    [
+        0.98181818,
+        0.0,
+    ],
+    [
+        1.09090909,
+        1.47727273,
+    ],
+    [
+        1.09090909,
+        -1.47727273,
+    ],
+    [
+        1.09090909,
+        0.0,
+    ],
+    [
+        1.2,
+        1.47,
+    ],
+    [
+        1.2,
+        -1.47,
+    ],
+    [
+        1.2,
+        0.0,
+    ],
+    [
+        0.0,
+        0.008,
+    ],
+    [
+        0.0,
+        -0.008,
+    ],
+    [
+        0.03888889,
+        0.01583021,
+    ],
+    [
+        0.03888889,
+        -0.01583021,
+    ],
+    [
+        0.07777778,
+        0.02355052,
+    ],
+    [
+        0.07777778,
+        -0.02355052,
+    ],
+    [
+        0.11666667,
+        0.03105252,
+    ],
+    [
+        0.11666667,
+        -0.03105252,
+    ],
+    [
+        0.15555556,
+        0.03823076,
+    ],
+    [
+        0.15555556,
+        -0.03823076,
+    ],
+    [
+        0.19444444,
+        0.04498415,
+    ],
+    [
+        0.19444444,
+        -0.04498415,
+    ],
+    [
+        0.23333333,
+        0.05121735,
+    ],
+    [
+        0.23333333,
+        -0.05121735,
+    ],
+    [
+        0.27222222,
+        0.05684208,
+    ],
+    [
+        0.27222222,
+        -0.05684208,
+    ],
+    [
+        0.31111111,
+        0.06177825,
+    ],
+    [
+        0.31111111,
+        -0.06177825,
+    ],
+    [
+        0.35,
+        0.06595511,
+    ],
+    [
+        0.35,
+        -0.06595511,
+    ],
+    [
+        0.38888889,
+        0.06931216,
+    ],
+    [
+        0.38888889,
+        -0.06931216,
+    ],
+    [
+        0.42777778,
+        0.07180001,
+    ],
+    [
+        0.42777778,
+        -0.07180001,
+    ],
+    [
+        0.46666667,
+        0.07338099,
+    ],
+    [
+        0.46666667,
+        -0.07338099,
+    ],
+    [
+        0.50555556,
+        0.07402972,
+    ],
+    [
+        0.50555556,
+        -0.07402972,
+    ],
+    [
+        0.54444444,
+        0.07373342,
+    ],
+    [
+        0.54444444,
+        -0.07373342,
+    ],
+    [
+        0.58333333,
+        0.0724921,
+    ],
+    [
+        0.58333333,
+        -0.0724921,
+    ],
+    [
+        0.62222222,
+        0.07031853,
+    ],
+    [
+        0.62222222,
+        -0.07031853,
+    ],
+    [
+        0.66111111,
+        0.06723809,
+    ],
+    [
+        0.66111111,
+        -0.06723809,
+    ],
+    [
+        0.7,
+        0.06328844,
+    ],
+    [
+        0.7,
+        -0.06328844,
+    ],
+    [
+        0.73888889,
+        0.05851899,
+    ],
+    [
+        0.73888889,
+        -0.05851899,
+    ],
+    [
+        0.77777778,
+        0.05299023,
+    ],
+    [
+        0.77777778,
+        -0.05299023,
+    ],
+    [
+        0.81666667,
+        0.04677291,
+    ],
+    [
+        0.81666667,
+        -0.04677291,
+    ],
+    [
+        0.85555556,
+        0.03994711,
+    ],
+    [
+        0.85555556,
+        -0.03994711,
+    ],
+    [
+        0.89444444,
+        0.03260113,
+    ],
+    [
+        0.89444444,
+        -0.03260113,
+    ],
+    [
+        0.93333333,
+        0.0248303,
+    ],
+    [
+        0.93333333,
+        -0.0248303,
+    ],
+    [
+        0.97222222,
+        0.0167357,
+    ],
+    [
+        0.97222222,
+        -0.0167357,
+    ],
+    [
+        1.01111111,
+        0.0084228,
+    ],
+    [
+        1.01111111,
+        -0.0084228,
+    ],
+    [
+        1.05,
+        0.0,
+    ],
+    [
+        1.05,
+        -0.0,
+    ],
+]
+line_groups = [
+    [],
+    [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+    ],
+    [
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        40,
+    ],
+    [
+        29,
+        30,
+        31,
+        32,
+        33,
+        34,
+        35,
+        36,
+        37,
+        38,
+        39,
+        41,
+    ],
+    [],
+    [
+        43,
+        44,
+        45,
+        46,
+        47,
+        48,
+        49,
+        50,
+        51,
+        52,
+        53,
+        54,
+        55,
+        56,
+        57,
+        58,
+        59,
+        60,
+        61,
+        62,
+        63,
+        64,
+        65,
+        66,
+        67,
+        68,
+        69,
+        70,
+        71,
+        72,
+        73,
+        74,
+        75,
+        76,
+        77,
+        78,
+        79,
+        80,
+        81,
+        82,
+        83,
+        84,
+        85,
+        86,
+        87,
+        88,
+        89,
+        90,
+        91,
+        92,
+        93,
+        94,
+        95,
+        96,
+        97,
+        98,
+    ],
+    [
+        99,
+        101,
+    ],
+    [
+        102,
+        103,
+        104,
+        105,
+        106,
+        107,
+        108,
+        109,
+        110,
+        111,
+        112,
+    ],
+    [
+        114,
+        115,
+        116,
+        117,
+        118,
+        119,
+        120,
+        121,
+    ],
+    [
+        123,
+        125,
+        127,
+        129,
+        131,
+        133,
+        135,
+        137,
+    ],
+    [
+        124,
+        126,
+        128,
+        130,
+        132,
+        134,
+        136,
+        138,
+    ],
+    [],
+    [],
+]
+line_groups_uids = [
+    [],
+    [
+        "curve_11aded20ef57",
+        "curve_01b3ee16389d",
+        "curve_7ca929adfb47",
+        "curve_1004fd24ef4e",
+        "curve_d797a7de43ab",
+        "curve_2cd39c156161",
+        "curve_4f6c34837149",
+        "curve_8d39dfcc34a1",
+        "curve_a1fce8422ddc",
+        "curve_e7b54cd9a99d",
+        "curve_59b396e091b0",
+        "curve_ccd5083d7f59",
+        "curve_fff8828b9118",
+        "curve_5f086603c85d",
+        "curve_9c6494363ca0",
+        "curve_978e9c548ce4",
+        "curve_cecc37f618f6",
+        "curve_76eaa1e0d3df",
+    ],
+    [
+        "curve_288e0ea228e6",
+        "curve_67cf03c97f5d",
+        "curve_19189de84f5b",
+        "curve_9f52cca8970b",
+        "curve_53c675b89474",
+        "curve_6846d2450a2f",
+        "curve_24469397d5ff",
+        "curve_699ed6f23a13",
+        "curve_bb9128d63ea4",
+        "curve_f1e605607f48",
+        "curve_5d1eb3f9ca7c",
+        "curve_c0bd81512311",
+    ],
+    [
+        "curve_c2319d5ed849",
+        "curve_d2980f543958",
+        "curve_9de0654ba552",
+        "curve_871920aa481b",
+        "curve_1b1a664c4084",
+        "curve_9f2362350cf6",
+        "curve_5417b86f41c2",
+        "curve_7cc175d484f7",
+        "curve_b89075d2a0da",
+        "curve_dd92b6f6e6d3",
+        "curve_0f4af5f39727",
+        "curve_72fa6524dd0e",
+    ],
+    [],
+    [
+        "curve_ea192a3dec0d",
+        "curve_a5e42b912199",
+        "curve_5892d29501ca",
+        "curve_33d077cbaa95",
+        "curve_f418a838b791",
+        "curve_bccb57c58f73",
+        "curve_8f142ad86efb",
+        "curve_e0e4d305fb84",
+        "curve_bcc311fc0570",
+        "curve_33767f0ad061",
+        "curve_040014eb6576",
+        "curve_6b866705f487",
+        "curve_788867930336",
+        "curve_f7fe17e7e75b",
+        "curve_36ac7f0ff7d0",
+        "curve_aa58e6514652",
+        "curve_c876543cdd4e",
+        "curve_31791a62fa90",
+        "curve_c157afae5a74",
+        "curve_185d5830cd4a",
+        "curve_1dfd7fb9e407",
+        "curve_dc30682d8eb2",
+        "curve_c2c4d6a9183a",
+        "curve_da3e8268a1fd",
+        "curve_665781034681",
+        "curve_f8243f9ab5f4",
+        "curve_aee3f92365c3",
+        "curve_7db712e3d5c0",
+        "curve_5b0cdadc26e1",
+        "curve_890caef56c1b",
+        "curve_dac0a2776eab",
+        "curve_5b2ba54acb4f",
+        "curve_93987013f94d",
+        "curve_0f2a5757fd9e",
+        "curve_cb763f61b64d",
+        "curve_7020b2a2bbec",
+        "curve_43c6a7ae2290",
+        "curve_1332cf153877",
+        "curve_a1e8343913a7",
+        "curve_577191ca4d3d",
+        "curve_2b1d86c905c9",
+        "curve_e1dbdc697941",
+        "curve_8b9f1b6a8803",
+        "curve_e6cb6d217586",
+        "curve_5e2b9f51feff",
+        "curve_d300faaf81ec",
+        "curve_41b96680476d",
+        "curve_46f948a6113f",
+        "curve_4d90e844fa98",
+        "curve_d21e10b00def",
+        "curve_3e12003092ba",
+        "curve_7483353fe6c3",
+        "curve_8d3c90d1f294",
+        "curve_3a07a1547dc2",
+        "curve_a2b4fd1fa217",
+        "curve_cf79f0338cdd",
+    ],
+    [
+        "curve_12801aea089d",
+        "curve_524b1a6f0da0",
+    ],
+    [
+        "curve_53fff7a03ad1",
+        "curve_f40abc050090",
+        "curve_de4812a23432",
+        "curve_6299db7926a4",
+        "curve_60579a4e7a3a",
+        "curve_a1285417e150",
+        "curve_b4d83f631c47",
+        "curve_1d3dd78d5e3e",
+        "curve_8d2abcf3388f",
+        "curve_3386eb3f4e0a",
+        "curve_35a25255c93c",
+    ],
+    [
+        "curve_5fd0446ece5d",
+        "curve_4334ad7e1469",
+        "curve_ea31d7caa698",
+        "curve_aa71d8a0cb86",
+        "curve_a42ca64d253a",
+        "curve_9b23ac581740",
+        "curve_30cfbb21f646",
+        "curve_9aeeddd024ac",
+    ],
+    [
+        "curve_166bf30d40c7",
+        "curve_631a255c6359",
+        "curve_4e4de22fab8d",
+        "curve_e13cada8935c",
+        "curve_0b6d300341ca",
+        "curve_7523b0846151",
+        "curve_7e0e1054b6e4",
+        "curve_8f1048564c4d",
+    ],
+    [
+        "curve_5ec3025ea065",
+        "curve_33e1ed1c55db",
+        "curve_f08c454b240e",
+        "curve_63e1d21fc375",
+        "curve_aca53a0af78b",
+        "curve_925f56154560",
+        "curve_5d312099bd7f",
+        "curve_f881bcd95847",
+    ],
+    [],
+    [],
+]
+
+[[geometry.curves]]
+id = 0
+uid = "curve_11aded20ef57"
+type = "line"
+points = [
+    0,
+    1,
+]
+line_group = 1
+
+[[geometry.curves]]
+id = 1
+uid = "curve_01b3ee16389d"
+type = "line"
+points = [
+    1,
+    2,
+]
+line_group = 1
+
+[[geometry.curves]]
+id = 2
+uid = "curve_7ca929adfb47"
+type = "line"
+points = [
+    2,
+    3,
+]
+line_group = 1
+
+[[geometry.curves]]
+id = 3
+uid = "curve_1004fd24ef4e"
+type = "line"
+points = [
+    3,
+    4,
+]
+line_group = 1
+
+[[geometry.curves]]
+id = 4
+uid = "curve_d797a7de43ab"
+type = "line"
+points = [
+    4,
+    5,
+]
+line_group = 1
+
+[[geometry.curves]]
+id = 5
+uid = "curve_2cd39c156161"
+type = "line"
+points = [
+    5,
+    6,
+]
+line_group = 1
+
+[[geometry.curves]]
+id = 6
+uid = "curve_4f6c34837149"
+type = "line"
+points = [
+    6,
+    7,
+]
+line_group = 1
+
+[[geometry.curves]]
+id = 7
+uid = "curve_8d39dfcc34a1"
+type = "line"
+points = [
+    7,
+    8,
+]
+line_group = 1
+
+[[geometry.curves]]
+id = 8
+uid = "curve_a1fce8422ddc"
+type = "line"
+points = [
+    8,
+    9,
+]
+line_group = 1
+
+[[geometry.curves]]
+id = 9
+uid = "curve_e7b54cd9a99d"
+type = "line"
+points = [
+    9,
+    10,
+]
+line_group = 1
+
+[[geometry.curves]]
+id = 10
+uid = "curve_59b396e091b0"
+type = "line"
+points = [
+    10,
+    11,
+]
+line_group = 1
+
+[[geometry.curves]]
+id = 11
+uid = "curve_ccd5083d7f59"
+type = "line"
+points = [
+    11,
+    12,
+]
+line_group = 1
+
+[[geometry.curves]]
+id = 12
+uid = "curve_fff8828b9118"
+type = "line"
+points = [
+    12,
+    13,
+]
+line_group = 1
+
+[[geometry.curves]]
+id = 13
+uid = "curve_5f086603c85d"
+type = "line"
+points = [
+    13,
+    14,
+]
+line_group = 1
+
+[[geometry.curves]]
+id = 14
+uid = "curve_9c6494363ca0"
+type = "line"
+points = [
+    14,
+    15,
+]
+line_group = 1
+
+[[geometry.curves]]
+id = 15
+uid = "curve_978e9c548ce4"
+type = "line"
+points = [
+    15,
+    16,
+]
+line_group = 1
+
+[[geometry.curves]]
+id = 16
+uid = "curve_cecc37f618f6"
+type = "line"
+points = [
+    16,
+    17,
+]
+line_group = 1
+
+[[geometry.curves]]
+id = 17
+uid = "curve_76eaa1e0d3df"
+type = "line"
+points = [
+    17,
+    18,
+]
+line_group = 1
+
+[[geometry.curves]]
+id = 18
+uid = "curve_288e0ea228e6"
+type = "line"
+points = [
+    19,
+    22,
+]
+line_group = 2
+
+[[geometry.curves]]
+id = 19
+uid = "curve_67cf03c97f5d"
+type = "line"
+points = [
+    22,
+    25,
+]
+line_group = 2
+
+[[geometry.curves]]
+id = 20
+uid = "curve_19189de84f5b"
+type = "line"
+points = [
+    25,
+    28,
+]
+line_group = 2
+
+[[geometry.curves]]
+id = 21
+uid = "curve_9f52cca8970b"
+type = "line"
+points = [
+    28,
+    31,
+]
+line_group = 2
+
+[[geometry.curves]]
+id = 22
+uid = "curve_53c675b89474"
+type = "line"
+points = [
+    31,
+    34,
+]
+line_group = 2
+
+[[geometry.curves]]
+id = 23
+uid = "curve_6846d2450a2f"
+type = "line"
+points = [
+    34,
+    37,
+]
+line_group = 2
+
+[[geometry.curves]]
+id = 24
+uid = "curve_24469397d5ff"
+type = "line"
+points = [
+    37,
+    40,
+]
+line_group = 2
+
+[[geometry.curves]]
+id = 25
+uid = "curve_699ed6f23a13"
+type = "line"
+points = [
+    40,
+    43,
+]
+line_group = 2
+
+[[geometry.curves]]
+id = 26
+uid = "curve_bb9128d63ea4"
+type = "line"
+points = [
+    43,
+    46,
+]
+line_group = 2
+
+[[geometry.curves]]
+id = 27
+uid = "curve_f1e605607f48"
+type = "line"
+points = [
+    46,
+    49,
+]
+line_group = 2
+
+[[geometry.curves]]
+id = 28
+uid = "curve_5d1eb3f9ca7c"
+type = "line"
+points = [
+    49,
+    52,
+]
+line_group = 2
+
+[[geometry.curves]]
+id = 29
+uid = "curve_c2319d5ed849"
+type = "line"
+points = [
+    20,
+    23,
+]
+line_group = 3
+
+[[geometry.curves]]
+id = 30
+uid = "curve_d2980f543958"
+type = "line"
+points = [
+    23,
+    26,
+]
+line_group = 3
+
+[[geometry.curves]]
+id = 31
+uid = "curve_9de0654ba552"
+type = "line"
+points = [
+    26,
+    29,
+]
+line_group = 3
+
+[[geometry.curves]]
+id = 32
+uid = "curve_871920aa481b"
+type = "line"
+points = [
+    29,
+    32,
+]
+line_group = 3
+
+[[geometry.curves]]
+id = 33
+uid = "curve_1b1a664c4084"
+type = "line"
+points = [
+    32,
+    35,
+]
+line_group = 3
+
+[[geometry.curves]]
+id = 34
+uid = "curve_9f2362350cf6"
+type = "line"
+points = [
+    35,
+    38,
+]
+line_group = 3
+
+[[geometry.curves]]
+id = 35
+uid = "curve_5417b86f41c2"
+type = "line"
+points = [
+    38,
+    41,
+]
+line_group = 3
+
+[[geometry.curves]]
+id = 36
+uid = "curve_7cc175d484f7"
+type = "line"
+points = [
+    41,
+    44,
+]
+line_group = 3
+
+[[geometry.curves]]
+id = 37
+uid = "curve_b89075d2a0da"
+type = "line"
+points = [
+    44,
+    47,
+]
+line_group = 3
+
+[[geometry.curves]]
+id = 38
+uid = "curve_dd92b6f6e6d3"
+type = "line"
+points = [
+    47,
+    50,
+]
+line_group = 3
+
+[[geometry.curves]]
+id = 39
+uid = "curve_0f4af5f39727"
+type = "line"
+points = [
+    50,
+    53,
+]
+line_group = 3
+
+[[geometry.curves]]
+id = 40
+uid = "curve_c0bd81512311"
+type = "line"
+points = [
+    0,
+    19,
+]
+line_group = 2
+
+[[geometry.curves]]
+id = 41
+uid = "curve_72fa6524dd0e"
+type = "line"
+points = [
+    18,
+    20,
+]
+line_group = 3
+
+[[geometry.curves]]
+id = 42
+uid = "curve_bd80db52057a"
+type = "line"
+points = [
+    52,
+    53,
+]
+line_group = -1
+
+[[geometry.curves]]
+id = 43
+uid = "curve_ea192a3dec0d"
+type = "line"
+points = [
+    55,
+    57,
+]
+line_group = 5
+
+[[geometry.curves]]
+id = 44
+uid = "curve_a5e42b912199"
+type = "line"
+points = [
+    57,
+    59,
+]
+line_group = 5
+
+[[geometry.curves]]
+id = 45
+uid = "curve_5892d29501ca"
+type = "line"
+points = [
+    59,
+    61,
+]
+line_group = 5
+
+[[geometry.curves]]
+id = 46
+uid = "curve_33d077cbaa95"
+type = "line"
+points = [
+    61,
+    63,
+]
+line_group = 5
+
+[[geometry.curves]]
+id = 47
+uid = "curve_f418a838b791"
+type = "line"
+points = [
+    63,
+    65,
+]
+line_group = 5
+
+[[geometry.curves]]
+id = 48
+uid = "curve_bccb57c58f73"
+type = "line"
+points = [
+    65,
+    67,
+]
+line_group = 5
+
+[[geometry.curves]]
+id = 49
+uid = "curve_8f142ad86efb"
+type = "line"
+points = [
+    67,
+    69,
+]
+line_group = 5
+
+[[geometry.curves]]
+id = 50
+uid = "curve_e0e4d305fb84"
+type = "line"
+points = [
+    69,
+    71,
+]
+line_group = 5
+
+[[geometry.curves]]
+id = 51
+uid = "curve_bcc311fc0570"
+type = "line"
+points = [
+    71,
+    73,
+]
+line_group = 5
+
+[[geometry.curves]]
+id = 52
+uid = "curve_33767f0ad061"
+type = "line"
+points = [
+    73,
+    75,
+]
+line_group = 5
+
+[[geometry.curves]]
+id = 53
+uid = "curve_040014eb6576"
+type = "line"
+points = [
+    75,
+    77,
+]
+line_group = 5
+
+[[geometry.curves]]
+id = 54
+uid = "curve_6b866705f487"
+type = "line"
+points = [
+    77,
+    79,
+]
+line_group = 5
+
+[[geometry.curves]]
+id = 55
+uid = "curve_788867930336"
+type = "line"
+points = [
+    79,
+    81,
+]
+line_group = 5
+
+[[geometry.curves]]
+id = 56
+uid = "curve_f7fe17e7e75b"
+type = "line"
+points = [
+    81,
+    83,
+]
+line_group = 5
+
+[[geometry.curves]]
+id = 57
+uid = "curve_36ac7f0ff7d0"
+type = "line"
+points = [
+    83,
+    85,
+]
+line_group = 5
+
+[[geometry.curves]]
+id = 58
+uid = "curve_aa58e6514652"
+type = "line"
+points = [
+    85,
+    87,
+]
+line_group = 5
+
+[[geometry.curves]]
+id = 59
+uid = "curve_c876543cdd4e"
+type = "line"
+points = [
+    87,
+    89,
+]
+line_group = 5
+
+[[geometry.curves]]
+id = 60
+uid = "curve_31791a62fa90"
+type = "line"
+points = [
+    89,
+    91,
+]
+line_group = 5
+
+[[geometry.curves]]
+id = 61
+uid = "curve_c157afae5a74"
+type = "line"
+points = [
+    91,
+    93,
+]
+line_group = 5
+
+[[geometry.curves]]
+id = 62
+uid = "curve_185d5830cd4a"
+type = "line"
+points = [
+    93,
+    95,
+]
+line_group = 5
+
+[[geometry.curves]]
+id = 63
+uid = "curve_1dfd7fb9e407"
+type = "line"
+points = [
+    95,
+    97,
+]
+line_group = 5
+
+[[geometry.curves]]
+id = 64
+uid = "curve_dc30682d8eb2"
+type = "line"
+points = [
+    97,
+    99,
+]
+line_group = 5
+
+[[geometry.curves]]
+id = 65
+uid = "curve_c2c4d6a9183a"
+type = "line"
+points = [
+    99,
+    101,
+]
+line_group = 5
+
+[[geometry.curves]]
+id = 66
+uid = "curve_da3e8268a1fd"
+type = "line"
+points = [
+    101,
+    103,
+]
+line_group = 5
+
+[[geometry.curves]]
+id = 67
+uid = "curve_665781034681"
+type = "line"
+points = [
+    103,
+    105,
+]
+line_group = 5
+
+[[geometry.curves]]
+id = 68
+uid = "curve_f8243f9ab5f4"
+type = "line"
+points = [
+    105,
+    107,
+]
+line_group = 5
+
+[[geometry.curves]]
+id = 69
+uid = "curve_aee3f92365c3"
+type = "line"
+points = [
+    107,
+    109,
+]
+line_group = 5
+
+[[geometry.curves]]
+id = 70
+uid = "curve_7db712e3d5c0"
+type = "line"
+points = [
+    56,
+    58,
+]
+line_group = 5
+
+[[geometry.curves]]
+id = 71
+uid = "curve_5b0cdadc26e1"
+type = "line"
+points = [
+    58,
+    60,
+]
+line_group = 5
+
+[[geometry.curves]]
+id = 72
+uid = "curve_890caef56c1b"
+type = "line"
+points = [
+    60,
+    62,
+]
+line_group = 5
+
+[[geometry.curves]]
+id = 73
+uid = "curve_dac0a2776eab"
+type = "line"
+points = [
+    62,
+    64,
+]
+line_group = 5
+
+[[geometry.curves]]
+id = 74
+uid = "curve_5b2ba54acb4f"
+type = "line"
+points = [
+    64,
+    66,
+]
+line_group = 5
+
+[[geometry.curves]]
+id = 75
+uid = "curve_93987013f94d"
+type = "line"
+points = [
+    66,
+    68,
+]
+line_group = 5
+
+[[geometry.curves]]
+id = 76
+uid = "curve_0f2a5757fd9e"
+type = "line"
+points = [
+    68,
+    70,
+]
+line_group = 5
+
+[[geometry.curves]]
+id = 77
+uid = "curve_cb763f61b64d"
+type = "line"
+points = [
+    70,
+    72,
+]
+line_group = 5
+
+[[geometry.curves]]
+id = 78
+uid = "curve_7020b2a2bbec"
+type = "line"
+points = [
+    72,
+    74,
+]
+line_group = 5
+
+[[geometry.curves]]
+id = 79
+uid = "curve_43c6a7ae2290"
+type = "line"
+points = [
+    74,
+    76,
+]
+line_group = 5
+
+[[geometry.curves]]
+id = 80
+uid = "curve_1332cf153877"
+type = "line"
+points = [
+    76,
+    78,
+]
+line_group = 5
+
+[[geometry.curves]]
+id = 81
+uid = "curve_a1e8343913a7"
+type = "line"
+points = [
+    78,
+    80,
+]
+line_group = 5
+
+[[geometry.curves]]
+id = 82
+uid = "curve_577191ca4d3d"
+type = "line"
+points = [
+    80,
+    82,
+]
+line_group = 5
+
+[[geometry.curves]]
+id = 83
+uid = "curve_2b1d86c905c9"
+type = "line"
+points = [
+    82,
+    84,
+]
+line_group = 5
+
+[[geometry.curves]]
+id = 84
+uid = "curve_e1dbdc697941"
+type = "line"
+points = [
+    84,
+    86,
+]
+line_group = 5
+
+[[geometry.curves]]
+id = 85
+uid = "curve_8b9f1b6a8803"
+type = "line"
+points = [
+    86,
+    88,
+]
+line_group = 5
+
+[[geometry.curves]]
+id = 86
+uid = "curve_e6cb6d217586"
+type = "line"
+points = [
+    88,
+    90,
+]
+line_group = 5
+
+[[geometry.curves]]
+id = 87
+uid = "curve_5e2b9f51feff"
+type = "line"
+points = [
+    90,
+    92,
+]
+line_group = 5
+
+[[geometry.curves]]
+id = 88
+uid = "curve_d300faaf81ec"
+type = "line"
+points = [
+    92,
+    94,
+]
+line_group = 5
+
+[[geometry.curves]]
+id = 89
+uid = "curve_41b96680476d"
+type = "line"
+points = [
+    94,
+    96,
+]
+line_group = 5
+
+[[geometry.curves]]
+id = 90
+uid = "curve_46f948a6113f"
+type = "line"
+points = [
+    96,
+    98,
+]
+line_group = 5
+
+[[geometry.curves]]
+id = 91
+uid = "curve_4d90e844fa98"
+type = "line"
+points = [
+    98,
+    100,
+]
+line_group = 5
+
+[[geometry.curves]]
+id = 92
+uid = "curve_d21e10b00def"
+type = "line"
+points = [
+    100,
+    102,
+]
+line_group = 5
+
+[[geometry.curves]]
+id = 93
+uid = "curve_3e12003092ba"
+type = "line"
+points = [
+    102,
+    104,
+]
+line_group = 5
+
+[[geometry.curves]]
+id = 94
+uid = "curve_7483353fe6c3"
+type = "line"
+points = [
+    104,
+    106,
+]
+line_group = 5
+
+[[geometry.curves]]
+id = 95
+uid = "curve_8d3c90d1f294"
+type = "line"
+points = [
+    106,
+    108,
+]
+line_group = 5
+
+[[geometry.curves]]
+id = 96
+uid = "curve_3a07a1547dc2"
+type = "line"
+points = [
+    108,
+    110,
+]
+line_group = 5
+
+[[geometry.curves]]
+id = 97
+uid = "curve_a2b4fd1fa217"
+type = "line"
+points = [
+    55,
+    56,
+]
+line_group = 5
+
+[[geometry.curves]]
+id = 98
+uid = "curve_cf79f0338cdd"
+type = "line"
+points = [
+    109,
+    110,
+]
+line_group = 5
+
+[[geometry.curves]]
+id = 99
+uid = "curve_12801aea089d"
+type = "line"
+points = [
+    6,
+    55,
+]
+line_group = 6
+
+[[geometry.curves]]
+id = 100
+uid = "curve_11c5e3563ecf"
+type = "line"
+points = [
+    12,
+    55,
+]
+line_group = -1
+
+[[geometry.curves]]
+id = 101
+uid = "curve_524b1a6f0da0"
+type = "line"
+points = [
+    18,
+    55,
+]
+line_group = 6
+
+[[geometry.curves]]
+id = 102
+uid = "curve_53fff7a03ad1"
+type = "line"
+points = [
+    21,
+    24,
+]
+line_group = 7
+
+[[geometry.curves]]
+id = 103
+uid = "curve_f40abc050090"
+type = "line"
+points = [
+    24,
+    27,
+]
+line_group = 7
+
+[[geometry.curves]]
+id = 104
+uid = "curve_de4812a23432"
+type = "line"
+points = [
+    27,
+    30,
+]
+line_group = 7
+
+[[geometry.curves]]
+id = 105
+uid = "curve_6299db7926a4"
+type = "line"
+points = [
+    30,
+    33,
+]
+line_group = 7
+
+[[geometry.curves]]
+id = 106
+uid = "curve_60579a4e7a3a"
+type = "line"
+points = [
+    33,
+    36,
+]
+line_group = 7
+
+[[geometry.curves]]
+id = 107
+uid = "curve_a1285417e150"
+type = "line"
+points = [
+    36,
+    39,
+]
+line_group = 7
+
+[[geometry.curves]]
+id = 108
+uid = "curve_b4d83f631c47"
+type = "line"
+points = [
+    39,
+    42,
+]
+line_group = 7
+
+[[geometry.curves]]
+id = 109
+uid = "curve_1d3dd78d5e3e"
+type = "line"
+points = [
+    42,
+    45,
+]
+line_group = 7
+
+[[geometry.curves]]
+id = 110
+uid = "curve_8d2abcf3388f"
+type = "line"
+points = [
+    45,
+    48,
+]
+line_group = 7
+
+[[geometry.curves]]
+id = 111
+uid = "curve_3386eb3f4e0a"
+type = "line"
+points = [
+    48,
+    51,
+]
+line_group = 7
+
+[[geometry.curves]]
+id = 112
+uid = "curve_35a25255c93c"
+type = "line"
+points = [
+    51,
+    54,
+]
+line_group = 7
+
+[[geometry.curves]]
+id = 113
+uid = "curve_10823e1c0054"
+type = "line"
+points = [
+    12,
+    55,
+]
+line_group = -1
+
+[[geometry.curves]]
+id = 114
+uid = "curve_5fd0446ece5d"
+type = "line"
+points = [
+    28,
+    29,
+]
+line_group = 8
+
+[[geometry.curves]]
+id = 115
+uid = "curve_4334ad7e1469"
+type = "line"
+points = [
+    31,
+    32,
+]
+line_group = 8
+
+[[geometry.curves]]
+id = 116
+uid = "curve_ea31d7caa698"
+type = "line"
+points = [
+    34,
+    35,
+]
+line_group = 8
+
+[[geometry.curves]]
+id = 117
+uid = "curve_aa71d8a0cb86"
+type = "line"
+points = [
+    37,
+    38,
+]
+line_group = 8
+
+[[geometry.curves]]
+id = 118
+uid = "curve_a42ca64d253a"
+type = "line"
+points = [
+    40,
+    41,
+]
+line_group = 8
+
+[[geometry.curves]]
+id = 119
+uid = "curve_9b23ac581740"
+type = "line"
+points = [
+    43,
+    44,
+]
+line_group = 8
+
+[[geometry.curves]]
+id = 120
+uid = "curve_30cfbb21f646"
+type = "line"
+points = [
+    46,
+    47,
+]
+line_group = 8
+
+[[geometry.curves]]
+id = 121
+uid = "curve_9aeeddd024ac"
+type = "line"
+points = [
+    49,
+    50,
+]
+line_group = 8
+
+[[geometry.curves]]
+id = 122
+uid = "curve_06b1435b6dd4"
+type = "line"
+points = [
+    52,
+    53,
+]
+line_group = -1
+
+[[geometry.curves]]
+id = 123
+uid = "curve_166bf30d40c7"
+type = "line"
+points = [
+    28,
+    71,
+]
+line_group = 9
+
+[[geometry.curves]]
+id = 124
+uid = "curve_5ec3025ea065"
+type = "line"
+points = [
+    29,
+    72,
+]
+line_group = 10
+
+[[geometry.curves]]
+id = 125
+uid = "curve_631a255c6359"
+type = "line"
+points = [
+    31,
+    75,
+]
+line_group = 9
+
+[[geometry.curves]]
+id = 126
+uid = "curve_33e1ed1c55db"
+type = "line"
+points = [
+    32,
+    76,
+]
+line_group = 10
+
+[[geometry.curves]]
+id = 127
+uid = "curve_4e4de22fab8d"
+type = "line"
+points = [
+    34,
+    79,
+]
+line_group = 9
+
+[[geometry.curves]]
+id = 128
+uid = "curve_f08c454b240e"
+type = "line"
+points = [
+    35,
+    80,
+]
+line_group = 10
+
+[[geometry.curves]]
+id = 129
+uid = "curve_e13cada8935c"
+type = "line"
+points = [
+    37,
+    83,
+]
+line_group = 9
+
+[[geometry.curves]]
+id = 130
+uid = "curve_63e1d21fc375"
+type = "line"
+points = [
+    38,
+    84,
+]
+line_group = 10
+
+[[geometry.curves]]
+id = 131
+uid = "curve_0b6d300341ca"
+type = "line"
+points = [
+    40,
+    87,
+]
+line_group = 9
+
+[[geometry.curves]]
+id = 132
+uid = "curve_aca53a0af78b"
+type = "line"
+points = [
+    41,
+    88,
+]
+line_group = 10
+
+[[geometry.curves]]
+id = 133
+uid = "curve_7523b0846151"
+type = "line"
+points = [
+    43,
+    91,
+]
+line_group = 9
+
+[[geometry.curves]]
+id = 134
+uid = "curve_925f56154560"
+type = "line"
+points = [
+    44,
+    92,
+]
+line_group = 10
+
+[[geometry.curves]]
+id = 135
+uid = "curve_7e0e1054b6e4"
+type = "line"
+points = [
+    46,
+    97,
+]
+line_group = 9
+
+[[geometry.curves]]
+id = 136
+uid = "curve_5d312099bd7f"
+type = "line"
+points = [
+    47,
+    98,
+]
+line_group = 10
+
+[[geometry.curves]]
+id = 137
+uid = "curve_8f1048564c4d"
+type = "line"
+points = [
+    49,
+    103,
+]
+line_group = 9
+
+[[geometry.curves]]
+id = 138
+uid = "curve_f881bcd95847"
+type = "line"
+points = [
+    50,
+    104,
+]
+line_group = 10
+
+[[geometry.curves]]
+id = 139
+uid = "curve_4e32b1eafe22"
+type = "line"
+points = [
+    52,
+    109,
+]
+line_group = -1
+
+[[geometry.curves]]
+id = 140
+uid = "curve_57150a371a15"
+type = "line"
+points = [
+    53,
+    110,
+]
+line_group = -1
+
+[[geometry.curves]]
+id = 141
+uid = "curve_b46d4e6c565a"
+type = "line"
+points = [
+    109,
+    54,
+]
+line_group = -1
+
+[[geometry.curves]]
+id = 142
+uid = "curve_fceb298f57b7"
+type = "line"
+points = [
+    110,
+    54,
+]
+line_group = -1
+
+[[geometry.curves]]
+id = 143
+uid = "curve_3f208a01097a"
+type = "line"
+points = [
+    109,
+    52,
+]
+line_group = -1
+
+[[geometry.curves]]
+id = 144
+uid = "curve_57ff6fb4b6fd"
+type = "line"
+points = [
+    110,
+    53,
+]
+line_group = -1
+
+[[geometry.blocks]]
+id = 0
+curves = [
+    { curve_uid = "curve_5fd0446ece5d", reversed = false },
+    { curve_uid = "curve_871920aa481b", reversed = false },
+    { curve_uid = "curve_4334ad7e1469", reversed = true },
+    { curve_uid = "curve_9f52cca8970b", reversed = true },
+]
+
+[[geometry.blocks]]
+id = 1
+curves = [
+    { curve_uid = "curve_4334ad7e1469", reversed = false },
+    { curve_uid = "curve_1b1a664c4084", reversed = false },
+    { curve_uid = "curve_ea31d7caa698", reversed = true },
+    { curve_uid = "curve_53c675b89474", reversed = true },
+]
+
+[[geometry.blocks]]
+id = 2
+curves = [
+    { curve_uid = "curve_ea31d7caa698", reversed = false },
+    { curve_uid = "curve_9f2362350cf6", reversed = false },
+    { curve_uid = "curve_aa71d8a0cb86", reversed = true },
+    { curve_uid = "curve_6846d2450a2f", reversed = true },
+]
+
+[[geometry.blocks]]
+id = 3
+curves = [
+    { curve_uid = "curve_24469397d5ff", reversed = false },
+    { curve_uid = "curve_a42ca64d253a", reversed = false },
+    { curve_uid = "curve_5417b86f41c2", reversed = true },
+    { curve_uid = "curve_aa71d8a0cb86", reversed = true },
+]
+
+[[geometry.blocks]]
+id = 4
+curves = [
+    { curve_uid = "curve_a42ca64d253a", reversed = false },
+    { curve_uid = "curve_7cc175d484f7", reversed = false },
+    { curve_uid = "curve_9b23ac581740", reversed = true },
+    { curve_uid = "curve_699ed6f23a13", reversed = true },
+]
+
+[[geometry.blocks]]
+id = 5
+curves = [
+    { curve_uid = "curve_9b23ac581740", reversed = false },
+    { curve_uid = "curve_b89075d2a0da", reversed = false },
+    { curve_uid = "curve_30cfbb21f646", reversed = true },
+    { curve_uid = "curve_bb9128d63ea4", reversed = true },
+]
+
+[[geometry.blocks]]
+id = 6
+curves = [
+    { curve_uid = "curve_f1e605607f48", reversed = false },
+    { curve_uid = "curve_9aeeddd024ac", reversed = false },
+    { curve_uid = "curve_dd92b6f6e6d3", reversed = true },
+    { curve_uid = "curve_30cfbb21f646", reversed = true },
+]
+
+[[geometry.blocks]]
+id = 7
+curves = [
+    { curve_uid = "curve_9aeeddd024ac", reversed = false },
+    { curve_uid = "curve_0f4af5f39727", reversed = false },
+    { curve_uid = "curve_06b1435b6dd4", reversed = true },
+    { curve_uid = "curve_5d1eb3f9ca7c", reversed = true },
+]
+
+[[geometry.blocks]]
+id = 8
+curves = [
+    { curve_uid = "curve_3f208a01097a", reversed = true },
+    { curve_uid = "curve_cf79f0338cdd", reversed = false },
+    { curve_uid = "curve_57ff6fb4b6fd", reversed = false },
+    { curve_uid = "curve_06b1435b6dd4", reversed = true },
+]

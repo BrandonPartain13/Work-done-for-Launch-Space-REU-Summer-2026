@@ -1,0 +1,70 @@
+# Generated 2026-06-21 07:54:16.559402
+
+[[points]]
+id = 0
+coords = [1.00000000, 0.00000000]
+
+[[points]]
+id = 1
+coords = [0.97492791, 0.22252093]
+
+[[points]]
+id = 2
+coords = [0.90096887, 0.43388374]
+
+[[points]]
+id = 3
+coords = [0.78183148, 0.62348980]
+
+[[points]]
+id = 4
+coords = [0.62348980, 0.78183148]
+
+[[points]]
+id = 5
+coords = [0.43388374, 0.90096887]
+
+[[points]]
+id = 6
+coords = [0.22252093, 0.97492791]
+
+[[points]]
+id = 7
+coords = [0.00000000, 1.00000000]
+
+[[points]]
+id = 8
+coords = [-0.22252093, 0.97492791]
+
+[[points]]
+id = 9
+coords = [-0.43388374, 0.90096887]
+
+[[points]]
+id = 10
+coords = [-0.62348980, 0.78183148]
+
+[[points]]
+id = 11
+coords = [-0.78183148, 0.62348980]
+
+[[points]]
+id = 12
+coords = [-0.90096887, 0.43388374]
+
+[[points]]
+id = 13
+coords = [-0.97492791, 0.22252093]
+
+[[points]]
+id = 14
+coords = [-1.00000000, 0.00000000]
+
+[[curves]]
+id = 0
+type = "spline"
+control_points = [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14]
+degree = 3
+rational = false
+line_group = 1
+

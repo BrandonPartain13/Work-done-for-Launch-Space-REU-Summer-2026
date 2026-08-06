@@ -1,0 +1,990 @@
+[metadata]
+version = "5.0"
+timestamp = "2026-06-29 11:49:51"
+
+# Upper airfoil nodes : [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13]
+# Lower airfoil nodes : [0, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26]
+# Upper domain pts (mid_cp, outer) per node:
+#   upper[0] node=0  mid(cp)=27  outer=28
+#   upper[1] node=1  mid(cp)=29  outer=30
+#   upper[2] node=2  mid(cp)=31  outer=32
+#   upper[3] node=3  mid(cp)=33  outer=34
+#   upper[4] node=4  mid(cp)=35  outer=36
+#   upper[5] node=5  mid(cp)=37  outer=38
+#   upper[6] node=6  mid(cp)=39  outer=40
+#   upper[7] node=7  mid(cp)=41  outer=42
+#   upper[8] node=8  mid(cp)=43  outer=44
+#   upper[9] node=9  mid(cp)=45  outer=46
+#   upper[10] node=10  mid(cp)=47  outer=48
+#   upper[11] node=11  mid(cp)=49  outer=50
+#   upper[12] node=12  mid(cp)=51  outer=52
+#   upper[13] node=13  mid(cp)=53  outer=54
+# Lower domain pts (mid_cp, outer) per node:
+#   lower[0] node=0  mid(cp)=27  outer=28
+#   lower[1] node=14  mid(cp)=55  outer=56
+#   lower[2] node=15  mid(cp)=57  outer=58
+#   lower[3] node=16  mid(cp)=59  outer=60
+#   lower[4] node=17  mid(cp)=61  outer=62
+#   lower[5] node=18  mid(cp)=63  outer=64
+#   lower[6] node=19  mid(cp)=65  outer=66
+#   lower[7] node=20  mid(cp)=67  outer=68
+#   lower[8] node=21  mid(cp)=69  outer=70
+#   lower[9] node=22  mid(cp)=71  outer=72
+#   lower[10] node=23  mid(cp)=73  outer=74
+#   lower[11] node=24  mid(cp)=75  outer=76
+#   lower[12] node=25  mid(cp)=77  outer=78
+#   lower[13] node=26  mid(cp)=79  outer=80
+[geometry]
+points = [
+    [0, 0],
+    [0.0052468, 0.0125011],
+    [0.0465628, 0.0344792],
+    [0.1101628, 0.0484567],
+    [0.1964187, 0.057164],
+    [0.3226976, 0.0599028],
+    [0.4397317, 0.05632],
+    [0.5602683, 0.0487619],
+    [0.6773025, 0.0388109],
+    [0.7840324, 0.0279828],
+    [0.8742554, 0.0176353],
+    [0.942728, 0.0090217],
+    [0.9854709, 0.0032804],
+    [1, 0.00126],
+    [0.0052468, -0.0125011],
+    [0.0465628, -0.0344792],
+    [0.1101628, -0.0484567],
+    [0.1964187, -0.057164],
+    [0.3226976, -0.0599028],
+    [0.4397317, -0.05632],
+    [0.5602683, -0.0487619],
+    [0.6773025, -0.0388109],
+    [0.7840324, -0.0279828],
+    [0.8742554, -0.0176353],
+    [0.942728, -0.0090217],
+    [0.9854709, -0.0032804],
+    [1, -0.00126],
+    [-0.75, 0],
+    [-1.5, 0],
+    [-0.4410755371, 0.6152418166],
+    [-0.8873978741, 1.217982533],
+    [-0.1965860431, 0.7439710182],
+    [-0.4397348861, 1.453462836],
+    [-0.002091392938, 0.7900084488],
+    [-0.1143455859, 1.531560198],
+    [0.1560857628, 0.8060787176],
+    [0.1157528255, 1.554993435],
+    [0.3252991716, 0.8098982879],
+    [0.3279007432, 1.559893776],
+    [0.4748644097, 0.8054966766],
+    [0.5099971194, 1.554673353],
+    [0.6153942039, 0.7967332462],
+    [0.6705201079, 1.544704592],
+    [0.7466503643, 0.7855979337],
+    [0.8159982287, 1.532384967],
+    [0.8642073777, 0.7736851353],
+    [0.9443823555, 1.519387471],
+    [0.9632332478, 0.7623385581],
+    [1.052211096, 1.507041816],
+    [1.038736192, 0.7528512686],
+    [1.134744384, 1.496680837],
+    [1.086192749, 0.7464863668],
+    [1.186914599, 1.489692334],
+    [1.103300147, 0.7441119904],
+    [1.206600293, 1.486963981],
+    [-0.4410755371, -0.6152418166],
+    [-0.8873978741, -1.217982533],
+    [-0.1965860431, -0.7439710182],
+    [-0.4397348861, -1.453462836],
+    [-0.002091392938, -0.7900084488],
+    [-0.1143455859, -1.531560198],
+    [0.1560857628, -0.8060787176],
+    [0.1157528255, -1.554993435],
+    [0.3252991716, -0.8098982879],
+    [0.3279007432, -1.559893776],
+    [0.4748644097, -0.8054966766],
+    [0.5099971194, -1.554673353],
+    [0.6153942039, -0.7967332462],
+    [0.6705201079, -1.544704592],
+    [0.7466503643, -0.7855979337],
+    [0.8159982287, -1.532384967],
+    [0.8642073777, -0.7736851353],
+    [0.9443823555, -1.519387471],
+    [0.9632332478, -0.7623385581],
+    [1.052211096, -1.507041816],
+    [1.038736192, -0.7528512686],
+    [1.134744384, -1.496680837],
+    [1.086192749, -0.7464863668],
+    [1.186914599, -1.489692334],
+    [1.103300147, -0.7441119904],
+    [1.206600293, -1.486963981],
+    [0.0008744666667, 0.002083516667],
+    [0.001748933333, 0.004167033333],
+    [0.0026234, 0.00625055],
+    [0.003497866667, 0.008334066667],
+    [0.004372333333, 0.01041758333],
+    [0.0121328, 0.01616411667],
+    [0.0190188, 0.01982713333],
+    [0.0259048, 0.02349015],
+    [0.0327908, 0.02715316667],
+    [0.0396768, 0.03081618333],
+    [0.0571628, 0.03680878333],
+    [0.0677628, 0.03913836667],
+    [0.0783628, 0.04146795],
+    [0.0889628, 0.04379753333],
+    [0.0995628, 0.04612711667],
+    [0.1245387833, 0.04990791667],
+    [0.1389147667, 0.05135913333],
+    [0.15329075, 0.05281035],
+    [0.1676667333, 0.05426156667],
+    [0.1820427167, 0.05571278333],
+    [0.2174651833, 0.05762046667],
+    [0.2385116667, 0.05807693333],
+    [0.25955815, 0.0585334],
+    [0.2806046333, 0.05898986667],
+    [0.3016511167, 0.05944633333],
+    [0.3422032833, 0.05930566667],
+    [0.3617089667, 0.05870853333],
+    [0.38121465, 0.0581114],
+    [0.4007203333, 0.05751426667],
+    [0.4202260167, 0.05691713333],
+    [0.4598211333, 0.05506031667],
+    [0.4799105667, 0.05380063333],
+    [0.5, 0.05254095],
+    [0.5200894333, 0.05128126667],
+    [0.5401788667, 0.05002158333],
+    [0.579774, 0.0471034],
+    [0.5992797, 0.0454449],
+    [0.6187854, 0.0437864],
+    [0.6382911, 0.0421279],
+    [0.6577968, 0.0404694],
+    [0.6950908167, 0.03700621667],
+    [0.7128791333, 0.03520153333],
+    [0.73066745, 0.03339685],
+    [0.7484557667, 0.03159216667],
+    [0.7662440833, 0.02978748333],
+    [0.7990695667, 0.02625821667],
+    [0.8141067333, 0.02453363333],
+    [0.8291439, 0.02280905],
+    [0.8441810667, 0.02108446667],
+    [0.8592182333, 0.01935988333],
+    [0.8856675, 0.0161997],
+    [0.8970796, 0.0147641],
+    [0.9084917, 0.0133285],
+    [0.9199038, 0.0118929],
+    [0.9313159, 0.0104573],
+    [0.9498518167, 0.008064816667],
+    [0.9569756333, 0.007107933333],
+    [0.96409945, 0.00615105],
+    [0.9712232667, 0.005194166667],
+    [0.9783470833, 0.004237283333],
+    [0.9878924167, 0.002943666667],
+    [0.9903139333, 0.002606933333],
+    [0.99273545, 0.0022702],
+    [0.9951569667, 0.001933466667],
+    [0.9975784833, 0.001596733333],
+    [0.0008744666667, -0.002083516667],
+    [0.001748933333, -0.004167033333],
+    [0.0026234, -0.00625055],
+    [0.003497866667, -0.008334066667],
+    [0.004372333333, -0.01041758333],
+    [0.0121328, -0.01616411667],
+    [0.0190188, -0.01982713333],
+    [0.0259048, -0.02349015],
+    [0.0327908, -0.02715316667],
+    [0.0396768, -0.03081618333],
+    [0.0571628, -0.03680878333],
+    [0.0677628, -0.03913836667],
+    [0.0783628, -0.04146795],
+    [0.0889628, -0.04379753333],
+    [0.0995628, -0.04612711667],
+    [0.1245387833, -0.04990791667],
+    [0.1389147667, -0.05135913333],
+    [0.15329075, -0.05281035],
+    [0.1676667333, -0.05426156667],
+    [0.1820427167, -0.05571278333],
+    [0.2174651833, -0.05762046667],
+    [0.2385116667, -0.05807693333],
+    [0.25955815, -0.0585334],
+    [0.2806046333, -0.05898986667],
+    [0.3016511167, -0.05944633333],
+    [0.3422032833, -0.05930566667],
+    [0.3617089667, -0.05870853333],
+    [0.38121465, -0.0581114],
+    [0.4007203333, -0.05751426667],
+    [0.4202260167, -0.05691713333],
+    [0.4598211333, -0.05506031667],
+    [0.4799105667, -0.05380063333],
+    [0.5, -0.05254095],
+    [0.5200894333, -0.05128126667],
+    [0.5401788667, -0.05002158333],
+    [0.579774, -0.0471034],
+    [0.5992797, -0.0454449],
+    [0.6187854, -0.0437864],
+    [0.6382911, -0.0421279],
+    [0.6577968, -0.0404694],
+    [0.6950908167, -0.03700621667],
+    [0.7128791333, -0.03520153333],
+    [0.73066745, -0.03339685],
+    [0.7484557667, -0.03159216667],
+    [0.7662440833, -0.02978748333],
+    [0.7990695667, -0.02625821667],
+    [0.8141067333, -0.02453363333],
+    [0.8291439, -0.02280905],
+    [0.8441810667, -0.02108446667],
+    [0.8592182333, -0.01935988333],
+    [0.8856675, -0.0161997],
+    [0.8970796, -0.0147641],
+    [0.9084917, -0.0133285],
+    [0.9199038, -0.0118929],
+    [0.9313159, -0.0104573],
+    [0.9498518167, -0.008064816667],
+    [0.9569756333, -0.007107933333],
+    [0.96409945, -0.00615105],
+    [0.9712232667, -0.005194166667],
+    [0.9783470833, -0.004237283333],
+    [0.9878924167, -0.002943666667],
+    [0.9903139333, -0.002606933333],
+    [0.99273545, -0.0022702],
+    [0.9951569667, -0.001933466667],
+    [0.9975784833, -0.001596733333]
+]
+
+[[geometry.curves]]
+id = 0
+type = "spline"
+control_points = [
+    0,
+    81,
+    82,
+    83,
+    84,
+    85,
+    1
+]
+degree = 3
+rational = false
+line_group = 0
+
+[[geometry.curves]]
+id = 1
+type = "spline"
+control_points = [
+    1,
+    86,
+    87,
+    88,
+    89,
+    90,
+    2
+]
+degree = 3
+rational = false
+line_group = 0
+
+[[geometry.curves]]
+id = 2
+type = "spline"
+control_points = [
+    2,
+    91,
+    92,
+    93,
+    94,
+    95,
+    3
+]
+degree = 3
+rational = false
+line_group = 0
+
+[[geometry.curves]]
+id = 3
+type = "spline"
+control_points = [
+    3,
+    96,
+    97,
+    98,
+    99,
+    100,
+    4
+]
+degree = 3
+rational = false
+line_group = 0
+
+[[geometry.curves]]
+id = 4
+type = "spline"
+control_points = [
+    4,
+    101,
+    102,
+    103,
+    104,
+    105,
+    5
+]
+degree = 3
+rational = false
+line_group = 0
+
+[[geometry.curves]]
+id = 5
+type = "spline"
+control_points = [
+    5,
+    106,
+    107,
+    108,
+    109,
+    110,
+    6
+]
+degree = 3
+rational = false
+line_group = 0
+
+[[geometry.curves]]
+id = 6
+type = "spline"
+control_points = [
+    6,
+    111,
+    112,
+    113,
+    114,
+    115,
+    7
+]
+degree = 3
+rational = false
+line_group = 0
+
+[[geometry.curves]]
+id = 7
+type = "spline"
+control_points = [
+    7,
+    116,
+    117,
+    118,
+    119,
+    120,
+    8
+]
+degree = 3
+rational = false
+line_group = 0
+
+[[geometry.curves]]
+id = 8
+type = "spline"
+control_points = [
+    8,
+    121,
+    122,
+    123,
+    124,
+    125,
+    9
+]
+degree = 3
+rational = false
+line_group = 0
+
+[[geometry.curves]]
+id = 9
+type = "spline"
+control_points = [
+    9,
+    126,
+    127,
+    128,
+    129,
+    130,
+    10
+]
+degree = 3
+rational = false
+line_group = 0
+
+[[geometry.curves]]
+id = 10
+type = "spline"
+control_points = [
+    10,
+    131,
+    132,
+    133,
+    134,
+    135,
+    11
+]
+degree = 3
+rational = false
+line_group = 0
+
+[[geometry.curves]]
+id = 11
+type = "spline"
+control_points = [
+    11,
+    136,
+    137,
+    138,
+    139,
+    140,
+    12
+]
+degree = 3
+rational = false
+line_group = 0
+
+[[geometry.curves]]
+id = 12
+type = "spline"
+control_points = [
+    12,
+    141,
+    142,
+    143,
+    144,
+    145,
+    13
+]
+degree = 3
+rational = false
+line_group = 0
+
+[[geometry.curves]]
+id = 13
+type = "spline"
+control_points = [
+    0,
+    146,
+    147,
+    148,
+    149,
+    150,
+    14
+]
+degree = 3
+rational = false
+line_group = 1
+
+[[geometry.curves]]
+id = 14
+type = "spline"
+control_points = [
+    14,
+    151,
+    152,
+    153,
+    154,
+    155,
+    15
+]
+degree = 3
+rational = false
+line_group = 1
+
+[[geometry.curves]]
+id = 15
+type = "spline"
+control_points = [
+    15,
+    156,
+    157,
+    158,
+    159,
+    160,
+    16
+]
+degree = 3
+rational = false
+line_group = 1
+
+[[geometry.curves]]
+id = 16
+type = "spline"
+control_points = [
+    16,
+    161,
+    162,
+    163,
+    164,
+    165,
+    17
+]
+degree = 3
+rational = false
+line_group = 1
+
+[[geometry.curves]]
+id = 17
+type = "spline"
+control_points = [
+    17,
+    166,
+    167,
+    168,
+    169,
+    170,
+    18
+]
+degree = 3
+rational = false
+line_group = 1
+
+[[geometry.curves]]
+id = 18
+type = "spline"
+control_points = [
+    18,
+    171,
+    172,
+    173,
+    174,
+    175,
+    19
+]
+degree = 3
+rational = false
+line_group = 1
+
+[[geometry.curves]]
+id = 19
+type = "spline"
+control_points = [
+    19,
+    176,
+    177,
+    178,
+    179,
+    180,
+    20
+]
+degree = 3
+rational = false
+line_group = 1
+
+[[geometry.curves]]
+id = 20
+type = "spline"
+control_points = [
+    20,
+    181,
+    182,
+    183,
+    184,
+    185,
+    21
+]
+degree = 3
+rational = false
+line_group = 1
+
+[[geometry.curves]]
+id = 21
+type = "spline"
+control_points = [
+    21,
+    186,
+    187,
+    188,
+    189,
+    190,
+    22
+]
+degree = 3
+rational = false
+line_group = 1
+
+[[geometry.curves]]
+id = 22
+type = "spline"
+control_points = [
+    22,
+    191,
+    192,
+    193,
+    194,
+    195,
+    23
+]
+degree = 3
+rational = false
+line_group = 1
+
+[[geometry.curves]]
+id = 23
+type = "spline"
+control_points = [
+    23,
+    196,
+    197,
+    198,
+    199,
+    200,
+    24
+]
+degree = 3
+rational = false
+line_group = 1
+
+[[geometry.curves]]
+id = 24
+type = "spline"
+control_points = [
+    24,
+    201,
+    202,
+    203,
+    204,
+    205,
+    25
+]
+degree = 3
+rational = false
+line_group = 1
+
+[[geometry.curves]]
+id = 25
+type = "spline"
+control_points = [
+    25,
+    206,
+    207,
+    208,
+    209,
+    210,
+    26
+]
+degree = 3
+rational = false
+line_group = 1
+
+[[geometry.curves]]
+id = 26
+type = "spline"
+control_points = [
+    0,
+    27,
+    28
+]
+degree = 3
+rational = false
+line_group = 2
+
+[[geometry.curves]]
+id = 27
+type = "spline"
+control_points = [
+    1,
+    29,
+    30
+]
+degree = 3
+rational = false
+line_group = 2
+
+[[geometry.curves]]
+id = 28
+type = "spline"
+control_points = [
+    2,
+    31,
+    32
+]
+degree = 3
+rational = false
+line_group = 2
+
+[[geometry.curves]]
+id = 29
+type = "spline"
+control_points = [
+    3,
+    33,
+    34
+]
+degree = 3
+rational = false
+line_group = 2
+
+[[geometry.curves]]
+id = 30
+type = "spline"
+control_points = [
+    4,
+    35,
+    36
+]
+degree = 3
+rational = false
+line_group = 2
+
+[[geometry.curves]]
+id = 31
+type = "spline"
+control_points = [
+    5,
+    37,
+    38
+]
+degree = 3
+rational = false
+line_group = 2
+
+[[geometry.curves]]
+id = 32
+type = "spline"
+control_points = [
+    6,
+    39,
+    40
+]
+degree = 3
+rational = false
+line_group = 2
+
+[[geometry.curves]]
+id = 33
+type = "spline"
+control_points = [
+    7,
+    41,
+    42
+]
+degree = 3
+rational = false
+line_group = 2
+
+[[geometry.curves]]
+id = 34
+type = "spline"
+control_points = [
+    8,
+    43,
+    44
+]
+degree = 3
+rational = false
+line_group = 2
+
+[[geometry.curves]]
+id = 35
+type = "spline"
+control_points = [
+    9,
+    45,
+    46
+]
+degree = 3
+rational = false
+line_group = 2
+
+[[geometry.curves]]
+id = 36
+type = "spline"
+control_points = [
+    10,
+    47,
+    48
+]
+degree = 3
+rational = false
+line_group = 2
+
+[[geometry.curves]]
+id = 37
+type = "spline"
+control_points = [
+    11,
+    49,
+    50
+]
+degree = 3
+rational = false
+line_group = 2
+
+[[geometry.curves]]
+id = 38
+type = "spline"
+control_points = [
+    12,
+    51,
+    52
+]
+degree = 3
+rational = false
+line_group = 2
+
+[[geometry.curves]]
+id = 39
+type = "spline"
+control_points = [
+    13,
+    53,
+    54
+]
+degree = 3
+rational = false
+line_group = 2
+
+[[geometry.curves]]
+id = 40
+type = "spline"
+control_points = [
+    14,
+    55,
+    56
+]
+degree = 3
+rational = false
+line_group = 3
+
+[[geometry.curves]]
+id = 41
+type = "spline"
+control_points = [
+    15,
+    57,
+    58
+]
+degree = 3
+rational = false
+line_group = 3
+
+[[geometry.curves]]
+id = 42
+type = "spline"
+control_points = [
+    16,
+    59,
+    60
+]
+degree = 3
+rational = false
+line_group = 3
+
+[[geometry.curves]]
+id = 43
+type = "spline"
+control_points = [
+    17,
+    61,
+    62
+]
+degree = 3
+rational = false
+line_group = 3
+
+[[geometry.curves]]
+id = 44
+type = "spline"
+control_points = [
+    18,
+    63,
+    64
+]
+degree = 3
+rational = false
+line_group = 3
+
+[[geometry.curves]]
+id = 45
+type = "spline"
+control_points = [
+    19,
+    65,
+    66
+]
+degree = 3
+rational = false
+line_group = 3
+
+[[geometry.curves]]
+id = 46
+type = "spline"
+control_points = [
+    20,
+    67,
+    68
+]
+degree = 3
+rational = false
+line_group = 3
+
+[[geometry.curves]]
+id = 47
+type = "spline"
+control_points = [
+    21,
+    69,
+    70
+]
+degree = 3
+rational = false
+line_group = 3
+
+[[geometry.curves]]
+id = 48
+type = "spline"
+control_points = [
+    22,
+    71,
+    72
+]
+degree = 3
+rational = false
+line_group = 3
+
+[[geometry.curves]]
+id = 49
+type = "spline"
+control_points = [
+    23,
+    73,
+    74
+]
+degree = 3
+rational = false
+line_group = 3
+
+[[geometry.curves]]
+id = 50
+type = "spline"
+control_points = [
+    24,
+    75,
+    76
+]
+degree = 3
+rational = false
+line_group = 3
+
+[[geometry.curves]]
+id = 51
+type = "spline"
+control_points = [
+    25,
+    77,
+    78
+]
+degree = 3
+rational = false
+line_group = 3
+
+[[geometry.curves]]
+id = 52
+type = "spline"
+control_points = [
+    26,
+    79,
+    80
+]
+degree = 3
+rational = false
+line_group = 3

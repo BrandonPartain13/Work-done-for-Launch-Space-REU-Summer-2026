@@ -1,0 +1,99 @@
+[metadata]
+version = "5.0"
+timestamp = "2026-06-21 12:24:13.372182"
+
+[grid]
+dimension = "2D"
+
+[geometry]
+points = [
+    [
+        0.20000000,
+        0.70000000,
+    ],
+    [
+        0.40000000,
+        0.70000000,
+    ],
+    [
+        0.80000000,
+        0.70000000,
+    ],
+    [
+        0.20000000,
+        0.40000000,
+    ],
+    [
+        0.40000000,
+        0.40000000,
+    ],
+    [
+        0.80000000,
+        0.50000000,
+    ],
+]
+line_groups = []
+
+[[geometry.curves]]
+id = 1
+type = "line"
+points = [
+    0,
+    3,
+]
+line_group = 1
+
+[[geometry.curves]]
+id = 2
+type = "line"
+points = [
+    0,
+    1,
+]
+line_group = 2
+
+[[geometry.curves]]
+id = 3
+type = "line"
+points = [
+    1,
+    4,
+]
+line_group = 1
+
+[[geometry.curves]]
+id = 4
+type = "line"
+points = [
+    3,
+    4,
+]
+line_group = 2
+
+[[geometry.curves]]
+id = 5
+type = "line"
+points = [
+    1,
+    2,
+]
+line_group = 3
+
+[[geometry.curves]]
+id = 6
+type = "line"
+points = [
+    2,
+    5,
+]
+line_group = 1
+
+[[geometry.curves]]
+id = 7
+type = "line"
+points = [
+    4,
+    5,
+]
+line_group = 3
+

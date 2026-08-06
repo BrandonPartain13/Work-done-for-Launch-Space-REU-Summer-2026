@@ -1,0 +1,1423 @@
+# Generated 2026-06-28 18:08:37.298426
+
+[geometry]
+points = [
+  [-0.10000000, 1.55000000],
+  [-0.28000000, 1.53000000],
+  [-0.45000000, 1.47000000],
+  [-0.62000000, 1.37000000],
+  [-0.78000000, 1.23000000],
+  [-0.92000000, 1.05000000],
+  [-1.04000000, 0.82000000],
+  [-1.13000000, 0.56000000],
+  [-1.19000000, 0.28000000],
+  [-1.22000000, 0.00000000],
+  [-1.19000000, -0.28000000],
+  [-1.13000000, -0.56000000],
+  [-1.04000000, -0.82000000],
+  [-0.92000000, -1.05000000],
+  [-0.78000000, -1.23000000],
+  [-0.62000000, -1.37000000],
+  [-0.45000000, -1.47000000],
+  [-0.28000000, -1.53000000],
+  [-0.10000000, -1.55000000],
+  [0.00000000, 1.55000000],
+  [0.00000000, -1.55000000],
+  [0.00000000, 0.00000000],
+  [0.10909091, 1.55000000],
+  [0.10909091, -1.55000000],
+  [0.10909091, 0.00000000],
+  [0.21818182, 1.55000000],
+  [0.21818182, -1.55000000],
+  [0.21818182, 0.00000000],
+  [0.32727273, 1.55000000],
+  [0.32727273, -1.55000000],
+  [0.32727273, 0.00000000],
+  [0.43636364, 1.55000000],
+  [0.43636364, -1.55000000],
+  [0.43636364, 0.00000000],
+  [0.54545455, 1.55000000],
+  [0.54545455, -1.55000000],
+  [0.54545455, 0.00000000],
+  [0.65454545, 1.55000000],
+  [0.65454545, -1.55000000],
+  [0.65454545, 0.00000000],
+  [0.76363636, 1.55000000],
+  [0.76363636, -1.55000000],
+  [0.76363636, 0.00000000],
+  [0.87272727, 1.55000000],
+  [0.87272727, -1.55000000],
+  [0.87272727, 0.00000000],
+  [0.98181818, 1.55000000],
+  [0.98181818, -1.55000000],
+  [0.98181818, 0.00000000],
+  [1.09090909, 1.55000000],
+  [1.09090909, -1.55000000],
+  [1.09090909, 0.00000000],
+  [1.20000000, 1.55000000],
+  [1.20000000, -1.55000000],
+  [1.20000000, 0.00000000],
+  [0.00000000, 0.00800000],
+  [0.00000000, -0.00800000],
+  [0.03888889, 0.01583021],
+  [0.03888889, -0.01583021],
+  [0.07777778, 0.02355052],
+  [0.07777778, -0.02355052],
+  [0.11666667, 0.03105252],
+  [0.11666667, -0.03105252],
+  [0.15555556, 0.03823076],
+  [0.15555556, -0.03823076],
+  [0.19444444, 0.04498415],
+  [0.19444444, -0.04498415],
+  [0.23333333, 0.05121735],
+  [0.23333333, -0.05121735],
+  [0.27222222, 0.05684208],
+  [0.27222222, -0.05684208],
+  [0.31111111, 0.06177825],
+  [0.31111111, -0.06177825],
+  [0.35000000, 0.06595511],
+  [0.35000000, -0.06595511],
+  [0.38888889, 0.06931216],
+  [0.38888889, -0.06931216],
+  [0.42777778, 0.07180001],
+  [0.42777778, -0.07180001],
+  [0.46666667, 0.07338099],
+  [0.46666667, -0.07338099],
+  [0.50555556, 0.07402972],
+  [0.50555556, -0.07402972],
+  [0.54444444, 0.07373342],
+  [0.54444444, -0.07373342],
+  [0.58333333, 0.07249210],
+  [0.58333333, -0.07249210],
+  [0.62222222, 0.07031853],
+  [0.62222222, -0.07031853],
+  [0.66111111, 0.06723809],
+  [0.66111111, -0.06723809],
+  [0.70000000, 0.06328844],
+  [0.70000000, -0.06328844],
+  [0.73888889, 0.05851899],
+  [0.73888889, -0.05851899],
+  [0.77777778, 0.05299023],
+  [0.77777778, -0.05299023],
+  [0.81666667, 0.04677291],
+  [0.81666667, -0.04677291],
+  [0.85555556, 0.03994711],
+  [0.85555556, -0.03994711],
+  [0.89444444, 0.03260113],
+  [0.89444444, -0.03260113],
+  [0.93333333, 0.02483030],
+  [0.93333333, -0.02483030],
+  [0.97222222, 0.01673570],
+  [0.97222222, -0.01673570],
+  [1.01111111, 0.00842280],
+  [1.01111111, -0.00842280],
+  [1.05000000, 0.00000000],
+  [1.05000000, -0.00000000],
+]
+line_groups = []
+
+[[geometry.curves]]
+id = 0
+type = "line"
+points = [
+  0,
+  1,
+]
+line_group = 1
+
+[[geometry.curves]]
+id = 1
+type = "line"
+points = [
+  1,
+  2,
+]
+line_group = 1
+
+[[geometry.curves]]
+id = 2
+type = "line"
+points = [
+  2,
+  3,
+]
+line_group = 1
+
+[[geometry.curves]]
+id = 3
+type = "line"
+points = [
+  3,
+  4,
+]
+line_group = 1
+
+[[geometry.curves]]
+id = 4
+type = "line"
+points = [
+  4,
+  5,
+]
+line_group = 1
+
+[[geometry.curves]]
+id = 5
+type = "line"
+points = [
+  5,
+  6,
+]
+line_group = 1
+
+[[geometry.curves]]
+id = 6
+type = "line"
+points = [
+  6,
+  7,
+]
+line_group = 1
+
+[[geometry.curves]]
+id = 7
+type = "line"
+points = [
+  7,
+  8,
+]
+line_group = 1
+
+[[geometry.curves]]
+id = 8
+type = "line"
+points = [
+  8,
+  9,
+]
+line_group = 1
+
+[[geometry.curves]]
+id = 9
+type = "line"
+points = [
+  9,
+  10,
+]
+line_group = 1
+
+[[geometry.curves]]
+id = 10
+type = "line"
+points = [
+  10,
+  11,
+]
+line_group = 1
+
+[[geometry.curves]]
+id = 11
+type = "line"
+points = [
+  11,
+  12,
+]
+line_group = 1
+
+[[geometry.curves]]
+id = 12
+type = "line"
+points = [
+  12,
+  13,
+]
+line_group = 1
+
+[[geometry.curves]]
+id = 13
+type = "line"
+points = [
+  13,
+  14,
+]
+line_group = 1
+
+[[geometry.curves]]
+id = 14
+type = "line"
+points = [
+  14,
+  15,
+]
+line_group = 1
+
+[[geometry.curves]]
+id = 15
+type = "line"
+points = [
+  15,
+  16,
+]
+line_group = 1
+
+[[geometry.curves]]
+id = 16
+type = "line"
+points = [
+  16,
+  17,
+]
+line_group = 1
+
+[[geometry.curves]]
+id = 17
+type = "line"
+points = [
+  17,
+  18,
+]
+line_group = 1
+
+[[geometry.curves]]
+id = 18
+type = "line"
+points = [
+  19,
+  22,
+]
+line_group = 2
+
+[[geometry.curves]]
+id = 19
+type = "line"
+points = [
+  22,
+  25,
+]
+line_group = 2
+
+[[geometry.curves]]
+id = 20
+type = "line"
+points = [
+  25,
+  28,
+]
+line_group = 2
+
+[[geometry.curves]]
+id = 21
+type = "line"
+points = [
+  28,
+  31,
+]
+line_group = 2
+
+[[geometry.curves]]
+id = 22
+type = "line"
+points = [
+  31,
+  34,
+]
+line_group = 2
+
+[[geometry.curves]]
+id = 23
+type = "line"
+points = [
+  34,
+  37,
+]
+line_group = 2
+
+[[geometry.curves]]
+id = 24
+type = "line"
+points = [
+  37,
+  40,
+]
+line_group = 2
+
+[[geometry.curves]]
+id = 25
+type = "line"
+points = [
+  40,
+  43,
+]
+line_group = 2
+
+[[geometry.curves]]
+id = 26
+type = "line"
+points = [
+  43,
+  46,
+]
+line_group = 2
+
+[[geometry.curves]]
+id = 27
+type = "line"
+points = [
+  46,
+  49,
+]
+line_group = 2
+
+[[geometry.curves]]
+id = 28
+type = "line"
+points = [
+  49,
+  52,
+]
+line_group = 2
+
+[[geometry.curves]]
+id = 29
+type = "line"
+points = [
+  20,
+  23,
+]
+line_group = 3
+
+[[geometry.curves]]
+id = 30
+type = "line"
+points = [
+  23,
+  26,
+]
+line_group = 3
+
+[[geometry.curves]]
+id = 31
+type = "line"
+points = [
+  26,
+  29,
+]
+line_group = 3
+
+[[geometry.curves]]
+id = 32
+type = "line"
+points = [
+  29,
+  32,
+]
+line_group = 3
+
+[[geometry.curves]]
+id = 33
+type = "line"
+points = [
+  32,
+  35,
+]
+line_group = 3
+
+[[geometry.curves]]
+id = 34
+type = "line"
+points = [
+  35,
+  38,
+]
+line_group = 3
+
+[[geometry.curves]]
+id = 35
+type = "line"
+points = [
+  38,
+  41,
+]
+line_group = 3
+
+[[geometry.curves]]
+id = 36
+type = "line"
+points = [
+  41,
+  44,
+]
+line_group = 3
+
+[[geometry.curves]]
+id = 37
+type = "line"
+points = [
+  44,
+  47,
+]
+line_group = 3
+
+[[geometry.curves]]
+id = 38
+type = "line"
+points = [
+  47,
+  50,
+]
+line_group = 3
+
+[[geometry.curves]]
+id = 39
+type = "line"
+points = [
+  50,
+  53,
+]
+line_group = 3
+
+[[geometry.curves]]
+id = 40
+type = "line"
+points = [
+  0,
+  19,
+]
+line_group = 2
+
+[[geometry.curves]]
+id = 41
+type = "line"
+points = [
+  18,
+  20,
+]
+line_group = 3
+
+[[geometry.curves]]
+id = 42
+type = "line"
+points = [
+  52,
+  53,
+]
+line_group = 4
+
+[[geometry.curves]]
+id = 43
+type = "line"
+points = [
+  55,
+  57,
+]
+line_group = 5
+
+[[geometry.curves]]
+id = 44
+type = "line"
+points = [
+  57,
+  59,
+]
+line_group = 5
+
+[[geometry.curves]]
+id = 45
+type = "line"
+points = [
+  59,
+  61,
+]
+line_group = 5
+
+[[geometry.curves]]
+id = 46
+type = "line"
+points = [
+  61,
+  63,
+]
+line_group = 5
+
+[[geometry.curves]]
+id = 47
+type = "line"
+points = [
+  63,
+  65,
+]
+line_group = 5
+
+[[geometry.curves]]
+id = 48
+type = "line"
+points = [
+  65,
+  67,
+]
+line_group = 5
+
+[[geometry.curves]]
+id = 49
+type = "line"
+points = [
+  67,
+  69,
+]
+line_group = 5
+
+[[geometry.curves]]
+id = 50
+type = "line"
+points = [
+  69,
+  71,
+]
+line_group = 5
+
+[[geometry.curves]]
+id = 51
+type = "line"
+points = [
+  71,
+  73,
+]
+line_group = 5
+
+[[geometry.curves]]
+id = 52
+type = "line"
+points = [
+  73,
+  75,
+]
+line_group = 5
+
+[[geometry.curves]]
+id = 53
+type = "line"
+points = [
+  75,
+  77,
+]
+line_group = 5
+
+[[geometry.curves]]
+id = 54
+type = "line"
+points = [
+  77,
+  79,
+]
+line_group = 5
+
+[[geometry.curves]]
+id = 55
+type = "line"
+points = [
+  79,
+  81,
+]
+line_group = 5
+
+[[geometry.curves]]
+id = 56
+type = "line"
+points = [
+  81,
+  83,
+]
+line_group = 5
+
+[[geometry.curves]]
+id = 57
+type = "line"
+points = [
+  83,
+  85,
+]
+line_group = 5
+
+[[geometry.curves]]
+id = 58
+type = "line"
+points = [
+  85,
+  87,
+]
+line_group = 5
+
+[[geometry.curves]]
+id = 59
+type = "line"
+points = [
+  87,
+  89,
+]
+line_group = 5
+
+[[geometry.curves]]
+id = 60
+type = "line"
+points = [
+  89,
+  91,
+]
+line_group = 5
+
+[[geometry.curves]]
+id = 61
+type = "line"
+points = [
+  91,
+  93,
+]
+line_group = 5
+
+[[geometry.curves]]
+id = 62
+type = "line"
+points = [
+  93,
+  95,
+]
+line_group = 5
+
+[[geometry.curves]]
+id = 63
+type = "line"
+points = [
+  95,
+  97,
+]
+line_group = 5
+
+[[geometry.curves]]
+id = 64
+type = "line"
+points = [
+  97,
+  99,
+]
+line_group = 5
+
+[[geometry.curves]]
+id = 65
+type = "line"
+points = [
+  99,
+  101,
+]
+line_group = 5
+
+[[geometry.curves]]
+id = 66
+type = "line"
+points = [
+  101,
+  103,
+]
+line_group = 5
+
+[[geometry.curves]]
+id = 67
+type = "line"
+points = [
+  103,
+  105,
+]
+line_group = 5
+
+[[geometry.curves]]
+id = 68
+type = "line"
+points = [
+  105,
+  107,
+]
+line_group = 5
+
+[[geometry.curves]]
+id = 69
+type = "line"
+points = [
+  107,
+  109,
+]
+line_group = 5
+
+[[geometry.curves]]
+id = 70
+type = "line"
+points = [
+  56,
+  58,
+]
+line_group = 5
+
+[[geometry.curves]]
+id = 71
+type = "line"
+points = [
+  58,
+  60,
+]
+line_group = 5
+
+[[geometry.curves]]
+id = 72
+type = "line"
+points = [
+  60,
+  62,
+]
+line_group = 5
+
+[[geometry.curves]]
+id = 73
+type = "line"
+points = [
+  62,
+  64,
+]
+line_group = 5
+
+[[geometry.curves]]
+id = 74
+type = "line"
+points = [
+  64,
+  66,
+]
+line_group = 5
+
+[[geometry.curves]]
+id = 75
+type = "line"
+points = [
+  66,
+  68,
+]
+line_group = 5
+
+[[geometry.curves]]
+id = 76
+type = "line"
+points = [
+  68,
+  70,
+]
+line_group = 5
+
+[[geometry.curves]]
+id = 77
+type = "line"
+points = [
+  70,
+  72,
+]
+line_group = 5
+
+[[geometry.curves]]
+id = 78
+type = "line"
+points = [
+  72,
+  74,
+]
+line_group = 5
+
+[[geometry.curves]]
+id = 79
+type = "line"
+points = [
+  74,
+  76,
+]
+line_group = 5
+
+[[geometry.curves]]
+id = 80
+type = "line"
+points = [
+  76,
+  78,
+]
+line_group = 5
+
+[[geometry.curves]]
+id = 81
+type = "line"
+points = [
+  78,
+  80,
+]
+line_group = 5
+
+[[geometry.curves]]
+id = 82
+type = "line"
+points = [
+  80,
+  82,
+]
+line_group = 5
+
+[[geometry.curves]]
+id = 83
+type = "line"
+points = [
+  82,
+  84,
+]
+line_group = 5
+
+[[geometry.curves]]
+id = 84
+type = "line"
+points = [
+  84,
+  86,
+]
+line_group = 5
+
+[[geometry.curves]]
+id = 85
+type = "line"
+points = [
+  86,
+  88,
+]
+line_group = 5
+
+[[geometry.curves]]
+id = 86
+type = "line"
+points = [
+  88,
+  90,
+]
+line_group = 5
+
+[[geometry.curves]]
+id = 87
+type = "line"
+points = [
+  90,
+  92,
+]
+line_group = 5
+
+[[geometry.curves]]
+id = 88
+type = "line"
+points = [
+  92,
+  94,
+]
+line_group = 5
+
+[[geometry.curves]]
+id = 89
+type = "line"
+points = [
+  94,
+  96,
+]
+line_group = 5
+
+[[geometry.curves]]
+id = 90
+type = "line"
+points = [
+  96,
+  98,
+]
+line_group = 5
+
+[[geometry.curves]]
+id = 91
+type = "line"
+points = [
+  98,
+  100,
+]
+line_group = 5
+
+[[geometry.curves]]
+id = 92
+type = "line"
+points = [
+  100,
+  102,
+]
+line_group = 5
+
+[[geometry.curves]]
+id = 93
+type = "line"
+points = [
+  102,
+  104,
+]
+line_group = 5
+
+[[geometry.curves]]
+id = 94
+type = "line"
+points = [
+  104,
+  106,
+]
+line_group = 5
+
+[[geometry.curves]]
+id = 95
+type = "line"
+points = [
+  106,
+  108,
+]
+line_group = 5
+
+[[geometry.curves]]
+id = 96
+type = "line"
+points = [
+  108,
+  110,
+]
+line_group = 5
+
+[[geometry.curves]]
+id = 97
+type = "line"
+points = [
+  55,
+  56,
+]
+line_group = 5
+
+[[geometry.curves]]
+id = 98
+type = "line"
+points = [
+  109,
+  110,
+]
+line_group = 5
+
+[[geometry.curves]]
+id = 99
+type = "line"
+points = [
+  5,
+  55,
+]
+line_group = 6
+
+[[geometry.curves]]
+id = 100
+type = "line"
+points = [
+  9,
+  55,
+]
+line_group = 6
+
+[[geometry.curves]]
+id = 101
+type = "line"
+points = [
+  13,
+  55,
+]
+line_group = 6
+
+[[geometry.curves]]
+id = 102
+type = "line"
+points = [
+  21,
+  24,
+]
+line_group = 7
+
+[[geometry.curves]]
+id = 103
+type = "line"
+points = [
+  24,
+  27,
+]
+line_group = 7
+
+[[geometry.curves]]
+id = 104
+type = "line"
+points = [
+  27,
+  30,
+]
+line_group = 7
+
+[[geometry.curves]]
+id = 105
+type = "line"
+points = [
+  30,
+  33,
+]
+line_group = 7
+
+[[geometry.curves]]
+id = 106
+type = "line"
+points = [
+  33,
+  36,
+]
+line_group = 7
+
+[[geometry.curves]]
+id = 107
+type = "line"
+points = [
+  36,
+  39,
+]
+line_group = 7
+
+[[geometry.curves]]
+id = 108
+type = "line"
+points = [
+  39,
+  42,
+]
+line_group = 7
+
+[[geometry.curves]]
+id = 109
+type = "line"
+points = [
+  42,
+  45,
+]
+line_group = 7
+
+[[geometry.curves]]
+id = 110
+type = "line"
+points = [
+  45,
+  48,
+]
+line_group = 7
+
+[[geometry.curves]]
+id = 111
+type = "line"
+points = [
+  48,
+  51,
+]
+line_group = 7
+
+[[geometry.curves]]
+id = 112
+type = "line"
+points = [
+  51,
+  54,
+]
+line_group = 7
+
+[[geometry.curves]]
+id = 113
+type = "line"
+points = [
+  9,
+  55,
+]
+line_group = 7
+
+[[geometry.curves]]
+id = 114
+type = "line"
+points = [
+  28,
+  29,
+]
+line_group = 8
+
+[[geometry.curves]]
+id = 115
+type = "line"
+points = [
+  31,
+  32,
+]
+line_group = 8
+
+[[geometry.curves]]
+id = 116
+type = "line"
+points = [
+  34,
+  35,
+]
+line_group = 8
+
+[[geometry.curves]]
+id = 117
+type = "line"
+points = [
+  37,
+  38,
+]
+line_group = 8
+
+[[geometry.curves]]
+id = 118
+type = "line"
+points = [
+  40,
+  41,
+]
+line_group = 8
+
+[[geometry.curves]]
+id = 119
+type = "line"
+points = [
+  43,
+  44,
+]
+line_group = 8
+
+[[geometry.curves]]
+id = 120
+type = "line"
+points = [
+  46,
+  47,
+]
+line_group = 8
+
+[[geometry.curves]]
+id = 121
+type = "line"
+points = [
+  49,
+  50,
+]
+line_group = 8
+
+[[geometry.curves]]
+id = 122
+type = "line"
+points = [
+  52,
+  53,
+]
+line_group = 8
+
+[[geometry.curves]]
+id = 123
+type = "line"
+points = [
+  28,
+  75,
+]
+line_group = 9
+
+[[geometry.curves]]
+id = 124
+type = "line"
+points = [
+  29,
+  76,
+]
+line_group = 10
+
+[[geometry.curves]]
+id = 125
+type = "line"
+points = [
+  31,
+  79,
+]
+line_group = 9
+
+[[geometry.curves]]
+id = 126
+type = "line"
+points = [
+  32,
+  80,
+]
+line_group = 10
+
+[[geometry.curves]]
+id = 127
+type = "line"
+points = [
+  34,
+  83,
+]
+line_group = 9
+
+[[geometry.curves]]
+id = 128
+type = "line"
+points = [
+  35,
+  84,
+]
+line_group = 10
+
+[[geometry.curves]]
+id = 129
+type = "line"
+points = [
+  37,
+  87,
+]
+line_group = 9
+
+[[geometry.curves]]
+id = 130
+type = "line"
+points = [
+  38,
+  88,
+]
+line_group = 10
+
+[[geometry.curves]]
+id = 131
+type = "line"
+points = [
+  40,
+  91,
+]
+line_group = 9
+
+[[geometry.curves]]
+id = 132
+type = "line"
+points = [
+  41,
+  92,
+]
+line_group = 10
+
+[[geometry.curves]]
+id = 133
+type = "line"
+points = [
+  43,
+  95,
+]
+line_group = 9
+
+[[geometry.curves]]
+id = 134
+type = "line"
+points = [
+  44,
+  96,
+]
+line_group = 10
+
+[[geometry.curves]]
+id = 135
+type = "line"
+points = [
+  46,
+  99,
+]
+line_group = 9
+
+[[geometry.curves]]
+id = 136
+type = "line"
+points = [
+  47,
+  100,
+]
+line_group = 10
+
+[[geometry.curves]]
+id = 137
+type = "line"
+points = [
+  49,
+  103,
+]
+line_group = 9
+
+[[geometry.curves]]
+id = 138
+type = "line"
+points = [
+  50,
+  104,
+]
+line_group = 10
+
+[[geometry.curves]]
+id = 139
+type = "line"
+points = [
+  52,
+  107,
+]
+line_group = 9
+
+[[geometry.curves]]
+id = 140
+type = "line"
+points = [
+  53,
+  108,
+]
+line_group = 10
+
+[[geometry.curves]]
+id = 141
+type = "line"
+points = [
+  109,
+  54,
+]
+line_group = 11
+
+[[geometry.curves]]
+id = 142
+type = "line"
+points = [
+  110,
+  54,
+]
+line_group = 11
+
+[[geometry.curves]]
+id = 143
+type = "line"
+points = [
+  109,
+  52,
+]
+line_group = 12
+
+[[geometry.curves]]
+id = 144
+type = "line"
+points = [
+  110,
+  53,
+]
+line_group = 12
+

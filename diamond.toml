@@ -1,0 +1,96 @@
+[metadata]
+version = "5.0"
+timestamp = "2026-06-09 10:57:08"
+
+[grid]
+dimension = "2D"
+type = "translation"
+"dz/dth" = 0.01
+"nz/nth" = 1
+casefile = "grid.cas"
+side_wall_bc = [7, 7]
+offset = [0.0, 0.0]
+scale_factor = 1.0
+[geometry]
+points = [
+    [
+        0.3995381506783412,
+        0.551958048686616,
+    ],
+    [
+        0.4457230828442221,
+        0.5,
+    ],
+    [
+        0.35720196285961703,
+        0.4990378139132108,
+    ],
+    [
+        0.44668526893101124,
+        0.4499663234869623,
+    ],
+    [
+        0.3533532185124603,
+        0.4499663234869623,
+    ],
+    [
+        0.3995381506783412,
+        0.3980082748003464,
+    ],
+]
+blocks = []
+line_groups = []
+
+[[geometry.curves]]
+id = 0
+type = "line"
+points = [
+    0,
+    1,
+]
+line_group = -1
+
+[[geometry.curves]]
+id = 1
+type = "line"
+points = [
+    3,
+    1,
+]
+line_group = -1
+
+[[geometry.curves]]
+id = 2
+type = "line"
+points = [
+    3,
+    5,
+]
+line_group = -1
+
+[[geometry.curves]]
+id = 3
+type = "line"
+points = [
+    4,
+    5,
+]
+line_group = -1
+
+[[geometry.curves]]
+id = 4
+type = "line"
+points = [
+    2,
+    4,
+]
+line_group = -1
+
+[[geometry.curves]]
+id = 5
+type = "line"
+points = [
+    2,
+    0,
+]
+line_group = -1

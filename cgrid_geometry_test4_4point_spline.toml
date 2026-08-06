@@ -1,0 +1,26 @@
+# Generated 2026-06-21 07:58:48.587376
+
+[[points]]
+id = 0
+coords = [0.00000000, 0.00000000]
+
+[[points]]
+id = 1
+coords = [0.30000000, 0.20000000]
+
+[[points]]
+id = 2
+coords = [0.70000000, 0.40000000]
+
+[[points]]
+id = 3
+coords = [1.00000000, 0.60000000]
+
+[[curves]]
+id = 0
+type = "spline"
+control_points = [0, 1, 2, 3]
+degree = 3
+rational = false
+line_group = 1
+
